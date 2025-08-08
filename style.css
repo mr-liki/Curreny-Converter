@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    background-color: #003049;
+    height: 20vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    color: #fdf0d5;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container{
+
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+  /* padding-bottom: 12vh; Leave space above the footer */
+}
+
+form{
+    /* border: 2px solid black;
+    border-radius: 1rem; */
+    min-height: 50vh;
+    width: 45vh;
+}
+
+form select, input, button{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+
+form input{
+    border: 1px solid lightgrey;
+    font-size: 1rem;
+    padding: 0.5rem;
+}
+.amount p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.from p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.to p{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.dropdown i{
+    padding-right:2rem;
+}
+
+.select-container select{
+    border: 1px solid lightgrey;
+    font-size: 1rem;
+    padding: 0.2rem;
+}
+
+.msg{
+    margin: 2rem 0 0 0; 
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+form button{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 3rem;
+    background-color: #669bbc;
+    cursor: pointer;
+    margin: 2.5rem 0 2rem 0;
+}
+
+.hide{
+    display: none;
+}
+footer{
+    position: fixed ;
+    bottom: 0;
+    height: 10vh;
+    width: 100%;
+    background-color: #003049;
+    text-align: center;
+    line-height: 10vh;
+    color: white;
+}
